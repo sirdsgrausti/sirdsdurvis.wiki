@@ -7,8 +7,8 @@ SIRDSDURVIS is certified* AI-FREE! Be sure that it contains no AI-generated code
 The source code and wiki of this game may contain:
 * cringeworthy phrases and sentences
 * spaghetti code done by an amateur
-* unmoving, ugly, or otherwise broken sprites/maps/terrain/other elements (unimportant)
-* convoluted plot (very unimportant)
+* unmoving, ugly, or otherwise broken sprites/maps/terrain/other elements (important)
+* convoluted plot (unimportant)
 
 ***
 

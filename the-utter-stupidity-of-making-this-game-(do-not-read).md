@@ -1,0 +1,2 @@
+I wanted to make A Game. And I think something is working, even though the code is so dumb and STUPID that it might as well not exist. Thank God for tutorials! 
+I am NOT a programmer, really. I am learning while I go. And I keep forgetting to update this repository :-(

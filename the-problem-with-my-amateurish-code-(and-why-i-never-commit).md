@@ -1,0 +1,1 @@
+Every. Single. Thing I make ends up looking like VIBE-CODING! Yuck! It all seems broken and stupidly glitchy. DP says that it appears GPT-ish, while MS does Not. Who do I listen to? And how do I prove DP wrong? I tried So hard to make it work :-(
